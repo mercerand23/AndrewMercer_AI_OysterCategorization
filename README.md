@@ -1,0 +1,2 @@
+# AndrewMercer_AI_OysterCategorization
+AI project involving categorizing oysters
